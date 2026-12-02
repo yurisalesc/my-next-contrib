@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">My Next Contrib compass mark</title>
+  <desc id="desc">A north-pointing compass with a branching path and three nodes, in midnight navy, electric blue and mint.</desc>
+  <defs>
+    <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#172847"/>
+      <stop offset="1" stop-color="#080f20"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#3a59f4"/>
+      <stop offset=".55" stop-color="#268ae8"/>
+      <stop offset="1" stop-color="#26e7b6"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2d7bff"/>
+      <stop offset="1" stop-color="#19daa5"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#navy)" stroke="#49647f" stroke-width="2" d="M160 16 260 56 304 160 260 264 160 304 60 264 16 160 60 56Z"/>
+  <circle cx="160" cy="160" r="108" fill="none" stroke="#37536e" stroke-width="2"/>
+  <circle cx="160" cy="160" r="86" fill="none" stroke="#284561" stroke-width="1.5" stroke-dasharray="3 8"/>
+  <path d="M160 52a108 108 0 0 1 108 108" fill="none" stroke="url(#rim)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M160 268A108 108 0 0 1 52 160" fill="none" stroke="#426afc" stroke-width="5" stroke-linecap="round"/>
+  <g stroke="#7190ac" stroke-width="2.5" stroke-linecap="round">
+    <path d="M160 47v11M160 262v11M47 160h11M262 160h11"/>
+    <path d="m83 83 7 7m140 140 7 7m0-154-7 7M90 230l-7 7" opacity=".7"/>
+  </g>
+  <!-- A geometric compass needle whose fork evokes the Git contribution graph. -->
+  <path d="M160 76 207 153 181 146 160 226 139 146 113 153Z" fill="url(#signal)"/>
+  <path d="M160 76v150l-21-80-26 7Z" fill="#fff" opacity=".14"/>
+  <path d="M160 213v-52c0-18-11-31-30-43l-13-9M160 183c0-21 12-30 31-43l12-8" fill="none" stroke="#0c1c32" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#dffdf7" stroke="#0c1c32" stroke-width="4">
+    <circle cx="117" cy="109" r="8"/>
+    <circle cx="203" cy="132" r="8"/>
+    <circle cx="160" cy="213" r="8"/>
+  </g>
+  <circle cx="160" cy="160" r="5" fill="#fff"/>
+  <path d="M264 30c3 13 10 20 23 23-13 3-20 10-23 23-3-13-10-20-23-23 13-3 20-10 23-23Z" fill="#35e2ba" stroke="#10253b" stroke-width="3" stroke-linejoin="round"/>
+</svg>
