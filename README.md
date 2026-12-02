@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./logo.svg" width="148" alt="My Next Contrib compass logo" />
+  <img src="./assets/logo.svg" width="148" alt="My Next Contrib compass logo" />
 
   <h1>My Next Contrib</h1>
 
@@ -166,6 +166,10 @@ Project scale: Any.
 ```
 
 The skill will request missing filters when needed and return only opportunities that meet the chosen constraints.
+
+<div align="center">
+  <img src="./assets/my-next-contrib-chat.gif" width="900" alt="My Next Contrib demonstration in ChatGPT" />
+</div>
 
 ## Example output
 
